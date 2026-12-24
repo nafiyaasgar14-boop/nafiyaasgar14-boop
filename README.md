@@ -1,14 +1,11 @@
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Nafiya Asgar - Data Science & Cybersecurity">
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:64666b,100:6e86e4&height=260&section=header&text=Nafiya%20Asgar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=data%20science%20%C2%B7%20data%20analytics%20%C2%B7%20cybersecurity&descSize=20&descAlignY=58" alt="Nafiya Asgar - Data Science and Cybersecurity" />
 
-<br>
-<br><p align="center">
-  <img src="https://img.shields.io/badge/BCA_Honours-5th_Semester-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Rajagiri_College-Kochi-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data_Science-Exploring-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data_Analytics-Learning-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cybersecurity-Exploring-111827?style=for-the-badge" />
+<p align="center">
+  <img src="https://img.shields.io/badge/BCA_Honours-5th_Semester-1d4ed8?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/Rajagiri_College-Kochi-1d4ed8?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/Data_Science-Exploring-1d4ed8?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/Data_Analytics-Learning-1d4ed8?style=for-the-badge&labelColor=111111" />
+  <img src="https://img.shields.io/badge/Cybersecurity-Exploring-1d4ed8?style=for-the-badge&labelColor=111111" />
 </p>
 
 
