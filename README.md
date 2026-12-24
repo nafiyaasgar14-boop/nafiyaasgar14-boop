@@ -68,9 +68,6 @@ I'm continuously learning, improving my problem-solving skills, and building pro
 
 ##  Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/nafiya-asgar-1b5a6a369)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nafiyaasgar14-boop)
-
----
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-53b0ae?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111)](https://www.linkedin.com/in/nafiya-asgar-1b5a6a369)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-53b0ae?style=for-the-badge&logo=github&logoColor=white&labelColor=111111)](https://github.com/nafiyaasgar14-boop)
 
